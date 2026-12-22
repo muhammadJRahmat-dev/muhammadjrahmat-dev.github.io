@@ -1,16 +1,13 @@
-## Hi there 👋
+# Muhammad Jamaludin Rahmat — Profil Profesional
 
-<!--
-**muhammadJRahmat-dev/muhammadjrahmat-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Landing page profil profesional & portofolio untuk `https://muhammadjrahmat-dev.github.io/`.
 
-Here are some ideas to get you started:
+## Fitur
+- **Performa Cepat:** Preload hero image, `fetchpriority="high"`, `decoding="async"`, `dns-prefetch`, `content-visibility: auto`, dan `requestAnimationFrame` throttling.
+- **SEO Lengkap:** Meta description, canonical URL, Open Graph (WhatsApp/Facebook), Twitter Card, JSON-LD `Person` Schema, `robots.txt`, dan `sitemap.xml`.
+- **Animasi & UI:** Scroll progress bar, staggered reveal (`IntersectionObserver`), subtle 3D tilt, ambient golden-hour glow, dan SVG favicon.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Cara Deploy
+1. Pastikan file `profile.jpg` berada di folder utama (sejajar dengan `index.html`).
+2. Push semua file ke repository `muhammadJRahmat-dev/muhammadjrahmat-dev.github.io`.
+3. Daftarkan `https://muhammadjrahmat-dev.github.io/sitemap.xml` di Google Search Console agar cepat terindeks Google.
