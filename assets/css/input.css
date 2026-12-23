@@ -1,0 +1,13 @@
+/*
+ * Sumber Tailwind CSS — JANGAN mengedit assets/css/tailwind.css langsung.
+ * Setelah mengubah class di index.html, build ulang:
+ *   npx tailwindcss -i ./assets/css/input.css -o ./assets/css/tailwind.css --minify
+ */
+@import "tailwindcss";
+
+/* Pindai hanya file yang memang dipakai (v4 auto-detect bisa terlalu luas) */
+@source "../../index.html";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}

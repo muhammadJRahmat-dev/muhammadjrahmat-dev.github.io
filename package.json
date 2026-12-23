@@ -1,0 +1,14 @@
+{
+  "name": "muhammadjrahmat-dev.github.io",
+  "version": "3.1.0",
+  "private": true,
+  "description": "Landing page portofolio — build Tailwind CSS lokal (tanpa CDN)",
+  "scripts": {
+    "build": "tailwindcss -i ./assets/css/input.css -o ./assets/css/tailwind.css --minify",
+    "watch": "tailwindcss -i ./assets/css/input.css -o ./assets/css/tailwind.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
