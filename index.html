@@ -33,21 +33,18 @@
   <meta name="twitter:image" content="https://muhammadjrahmat-dev.github.io/assets/img/og-image.jpg" />
   <meta name="twitter:image:alt" content="Muhammad Jamaludin Rahmat — Pendidik PAUD, Operator Layanan Operasional, Web &amp; EdTech Developer" />
 
-  <!-- Favicon & Theme -->
+  <!-- Favicon, Apple Touch Icon, Manifest & Theme -->
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="./assets/icons/apple-touch-icon.png" />
+  <link rel="manifest" href="./site.webmanifest" />
   <meta name="theme-color" content="#0f172a" />
 
-  <!-- Performance: DNS Prefetch & Preconnect -->
-  <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
-  <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- Performance: preload hero (WebP) & font lokal -->
+  <link rel="preload" as="image" href="./assets/img/profile.webp" type="image/webp" />
+  <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/inter-latin-wght-normal.woff2" crossorigin />
 
-  <!-- Preload Hero Image -->
-  <link rel="preload" as="image" href="./profile.jpg" />
-
-  <!-- Google Fonts (Non-blocking display swap) -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Font Inter self-hosted (tanpa Google Fonts CDN) -->
+  <link rel="stylesheet" href="./assets/css/fonts.css" />
 
   <!-- Tailwind CSS (build lokal, minified — hasil compile dari assets/css/input.css) -->
   <link rel="stylesheet" href="./assets/css/tailwind.css" />
@@ -89,8 +86,7 @@
       "https://www.instagram.com/muhammadjrahmat.victoria",
       "https://www.facebook.com/muhammadjrahmat.victoria",
       "https://www.tiktok.com/@muhammadjvictoria",
-      "https://rapor.alhikmahciptamargi.my.id",
-      "https://bapopsicilebar.my.id"
+      "https://www.bapopsicilebar.my.id"
     ]
   }
   </script>
@@ -105,7 +101,7 @@
     <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
       <a href="#" class="font-bold text-slate-900 tracking-tight text-lg flex items-center gap-2" aria-label="Beranda mjr.dev">
         <img src="./assets/favicon.svg" alt="" width="24" height="24" class="w-6 h-6 rounded-md" />
-        <span>mjr<span class="text-amber-600">.dev</span></span>
+        <span>mjr<span class="text-amber-700">.dev</span></span>
       </a>
       <nav class="hidden sm:flex items-center gap-6 text-sm font-medium text-slate-600" aria-label="Navigasi Utama">
         <a href="#peran" class="nav-link hover:text-slate-900 transition">Peran</a>
@@ -149,15 +145,18 @@
 
         <div class="md:col-span-5 flex justify-center md:justify-end" data-reveal style="--reveal-delay: 160ms;">
           <div class="portrait-frame relative w-64 sm:w-72 aspect-[3/4] rounded-3xl overflow-hidden shadow-2xl ring-4 ring-white bg-slate-200">
-            <img
-              src="./profile.jpg"
-              alt="Foto profil Muhammad Jamaludin Rahmat"
-              width="288"
-              height="384"
-              fetchpriority="high"
-              decoding="async"
-              class="w-full h-full object-cover"
-            />
+            <picture class="block w-full h-full">
+              <source srcset="./assets/img/profile.webp" type="image/webp" />
+              <img
+                src="./profile.jpg"
+                alt="Foto profil Muhammad Jamaludin Rahmat"
+                width="288"
+                height="384"
+                fetchpriority="high"
+                decoding="async"
+                class="w-full h-full object-cover"
+              />
+            </picture>
             <div class="absolute inset-0 bg-gradient-to-t from-slate-950/65 via-transparent to-transparent"></div>
             <div class="relative z-10 h-full flex flex-col justify-end p-4 text-white">
               <p class="text-xs font-medium text-amber-300">Web &amp; EdTech Developer</p>
@@ -256,7 +255,7 @@
                 Pusat informasi, berita kegiatan, dan dokumentasi olahraga pelajar tingkat Kecamatan Cilebar.
               </p>
             </div>
-            <a href="http://bapopsicilebar.my.id/" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center text-sm font-semibold text-teal-700 hover:text-amber-700 transition">
+            <a href="https://www.bapopsicilebar.my.id/" target="_blank" rel="noopener noreferrer" class="mt-4 inline-flex items-center text-sm font-semibold text-teal-700 hover:text-amber-700 transition">
               bapopsicilebar.my.id ↗
             </a>
           </article>
@@ -403,9 +402,9 @@
   <!-- Footer -->
   <footer class="py-10 bg-slate-50 border-t border-slate-200">
     <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <a href="#" class="font-bold text-slate-900 tracking-tight text-base flex items-center gap-2" aria-label="Kembali ke atas">
+      <a href="#" class="font-bold text-slate-900 tracking-tight text-base flex items-center gap-2" aria-label="mjr.dev — Kembali ke atas">
         <img src="./assets/favicon.svg" alt="" width="20" height="20" class="w-5 h-5 rounded-md" />
-        <span>mjr<span class="text-amber-600">.dev</span></span>
+        <span>mjr<span class="text-amber-700">.dev</span></span>
       </a>
       <p class="text-xs text-slate-500 text-center sm:text-right">© <span id="year">2026</span> Muhammad Jamaludin Rahmat. Dibangun untuk GitHub Pages.</p>
     </div>

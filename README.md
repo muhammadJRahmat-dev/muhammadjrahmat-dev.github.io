@@ -10,13 +10,20 @@ Landing page profil profesional & portofolio untuk `https://muhammadjrahmat-dev.
 ## Struktur
 ```
 ├── index.html              # Halaman utama
-├── profile.jpg             # Foto profil hero (900×1200, ~203KB, rasio 3:4)
+├── 404.html                # Halaman 404 kustom (otomatis dipakai GitHub Pages)
+├── profile.jpg             # Foto profil hero (900×1200, ~203KB, rasio 3:4) — fallback + og:image
+├── site.webmanifest        # Manifest PWA (nama, ikon, theme color)
 ├── assets/
 │   ├── favicon.svg
-│   ├── img/og-image.jpg    # Banner Open Graph 1200×630 untuk share WhatsApp/Facebook/X
+│   ├── fonts/inter-latin-wght-normal.woff2   # Inter variable self-hosted (48KB, subset latin)
+│   ├── icons/              # apple-touch-icon.png (180), icon-192.png, icon-512.png
+│   ├── img/
+│   │   ├── og-image.jpg    # Banner Open Graph 1200×630 untuk share WhatsApp/Facebook/X
+│   │   └── profile.webp    # Hero WebP (900×1200, ~123KB) — dipakai via <picture>
 │   ├── css/
 │   │   ├── input.css       # Sumber Tailwind (jangan edit tailwind.css langsung)
 │   │   ├── tailwind.css    # HASIL BUILD — commit file ini agar GitHub Pages jalan tanpa build
+│   │   ├── fonts.css       # @font-face Inter lokal
 │   │   └── style.css       # Style kustom (animasi, reveal, tilt)
 │   └── js/main.js
 ├── docs/image-prompts.md   # Prompt AI siap pakai untuk membuat/mengganti gambar
@@ -27,12 +34,14 @@ Landing page profil profesional & portofolio untuk `https://muhammadjrahmat-dev.
 
 ## Mengganti Gambar
 - `profile.jpg` — timpa langsung dengan foto baru (rasio **3:4**, ideal 900×1200, ≤ 250 KB).
-- `assets/img/og-image.jpg` — setelah `profile.jpg` diganti, buat ulang banner share dengan:
+- Setelah `profile.jpg` diganti, buat ulang turunannya:
   ```bash
   pip install pillow
-  python3 scripts/make_og.py
+  python3 scripts/make_og.py                                   # → assets/img/og-image.jpg
+  python3 -c "from PIL import Image; Image.open('profile.jpg').save('assets/img/profile.webp','WEBP',quality=80,method=6)"  # → hero WebP
   ```
-  (kalau font Inter tidak terpasang di sistem, tambahkan `--font-dir <folder-font-inter>`).
+  (kalau font Inter tidak terpasang di sistem, tambahkan `--font-dir <folder-font-inter>` pada `make_og.py`).
+  Jangan lupa hapus cache CDN/browser saat mengecek perubahan.
 - Prompt AI untuk membuat gambar dari nol ada di [`docs/image-prompts.md`](docs/image-prompts.md).
 
 ## Development
