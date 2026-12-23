@@ -4,11 +4,14 @@ Dokumen ini berisi prompt siap pakai untuk membuat/mengganti gambar di landing p
 Semua prompt dalam **bahasa Inggris** karena model AI gambar (Midjourney, DALL·E, Gemini/Nano Banana,
 Ideogram, Canva AI, dsb.) hasilnya jauh lebih bagus dalam bahasa Inggris.
 
-> **Catatan penting:** foto yang terpasang saat ini (`profile.jpg` & `assets/img/og-image.jpg`)
-> adalah potret profesional hasil AI (Canva AI) dan sudah terpasang di halaman.
-> Prompt di bawah untuk membuat versi/gaya lain. Jangan pakai foto AI untuk hal yang
-> bersifat verifikasi resmi (mis. dokumen dinas) — ini murni untuk visual portofolio.
-> Foto asli Anda sebelumnya masih tersimpan di riwayat git (`git show a75f4b4:profile.jpg`).
+> **Catatan penting:** gambar yang terpasang saat ini (`profile.jpg` & `assets/img/og-image.jpg`)
+> adalah **foto asli Anda** (dioptimasi dari 1728×2304 → 900×1200).
+> Prompt di bawah hanya untuk membuat versi/gaya lain bila memang diinginkan.
+> **Penting:** hasil AI dari prompt teks saja tidak akan mirip wajah Anda — gunakan fitur
+> *reference image / face reference* dengan foto asli Anda (mis. Midjourney `--cref`,
+> atau upload foto sebagai referensi di Gemini/Canva) supaya wajahnya tetap Anda.
+> Jangan pakai foto AI untuk hal yang bersifat verifikasi resmi (mis. dokumen dinas) —
+> ini murni untuk visual portofolio.
 
 ---
 
@@ -32,6 +35,7 @@ Ideogram, Canva AI, dsb.) hasilnya jauh lebih bagus dalam bahasa Inggris.
 
 ### Opsi A — Pendidik/Profesional (batik + peci, hangat & berwibawa)
 Cocok karena sesuai jati diri Anda (Kepala Sekolah PAUD & unsur pendidikan).
+Gunakan bersama **foto asli Anda sebagai referensi wajah**.
 
 ```
 Professional corporate portrait photograph of an Indonesian man in his early 40s, warm confident smile, wearing a black peci (songkok) and black-rimmed glasses, dressed in a crisp navy blue batik shirt with subtle classic pattern, three-quarter body pose with arms relaxed, slight turn to camera, standing in a bright modern office with softly blurred background, soft studio lighting with gentle golden rim light, clean dark slate and teal gradient backdrop, photorealistic editorial photography, 85mm lens look, sharp focus on face, natural skin texture, vertical 3:4 portrait composition, high detail

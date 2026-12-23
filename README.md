@@ -10,7 +10,7 @@ Landing page profil profesional & portofolio untuk `https://muhammadjrahmat-dev.
 ## Struktur
 ```
 ├── index.html              # Halaman utama
-├── profile.jpg             # Foto profil hero (900×1200, ~133KB, rasio 3:4)
+├── profile.jpg             # Foto profil hero (900×1200, ~203KB, rasio 3:4)
 ├── assets/
 │   ├── favicon.svg
 │   ├── img/og-image.jpg    # Banner Open Graph 1200×630 untuk share WhatsApp/Facebook/X
